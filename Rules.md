@@ -7,7 +7,7 @@ Lets see how a sample rule will look like and then proceed to explain the differ
 		"priority": 3,
 		"on" : true,
 		"condition": function(R) {
-			R.when(this && (this.transactionTotal < 500));
+			R.when(this.transactionTotal < 500);
 		},
 		"consequence": function(R) {
 			this.result = false;
