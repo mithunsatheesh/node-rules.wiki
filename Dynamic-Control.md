@@ -7,25 +7,25 @@ This function is used to dynamically turn ON or OFF a rule. For this to work its
 
 Look at the sample code below
 
-        var rules = [{
-            "condition": function(R) {
-                R.when(1);
-            },
-            "consequence": function(R) {
-                R.stop();
-            },
-            "id": "one",
-            "on":true
-        }, {
-            "condition": function(R) {
-                R.when(0);
-            },
-            "consequence": function(R) {
-                R.stop();
-            },
-            "id": "two",
-            "on": false
-        }];
+    var rules = [{
+        "condition": function(R) {
+            R.when(1);
+        },
+        "consequence": function(R) {
+            R.stop();
+        },
+        "id": "one",
+        "on":true
+    }, {
+        "condition": function(R) {
+            R.when(0);
+        },
+        "consequence": function(R) {
+            R.stop();
+        },
+        "id": "two",
+        "on": false
+    }];
         var R = new RuleEngine(rules);
         R.turn("OFF", {
            "id": "one"
@@ -39,26 +39,26 @@ This function is used to dynamically change the priority of a rule while rule en
 
 See example below
 
-var rules = [{
-            "condition": function(R) {
-                R.when(1);
-            },
-            "consequence": function(R) {
-                R.stop();
-            },
-            "id": "one",
-            "priority":4
-        }, {
-            "condition": function(R) {
-                R.when(0);
-            },
-            "consequence": function(R) {
-                R.stop();
-            },
-            "id": "two",
-            "priority":6
-        }];
-        var R = new RuleEngine(rules);
+    var rules = [{
+        "condition": function(R) {
+            R.when(1);
+        },
+        "consequence": function(R) {
+            R.stop();
+        },
+        "id": "one",
+        "priority":4
+    }, {
+        "condition": function(R) {
+            R.when(0);
+        },
+        "consequence": function(R) {
+            R.stop();
+        },
+        "id": "two",
+        "priority":6
+    }];
+    var R = new RuleEngine(rules);
         R.prioritize(10, {
            "id": "one"
         });
