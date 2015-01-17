@@ -26,10 +26,10 @@ Look at the sample code below
         "id": "two",
         "on": false
     }];
-        var R = new RuleEngine(rules);
-        R.turn("OFF", {
-           "id": "one"
-        });
+    var R = new RuleEngine(rules);
+    R.turn("OFF", {
+       "id": "one"
+    });
 
 Here the rule with id as "one" was in true state when we passed it to the Rule engine instance. `R.turn` call above will set its state to false.
 
@@ -59,8 +59,8 @@ See example below
         "priority":6
     }];
     var R = new RuleEngine(rules);
-        R.prioritize(10, {
-           "id": "one"
-        });
+    R.prioritize(10, {
+       "id": "one"
+    });
 
 The above `prioritize` call will give more priority to Rule with id "one" as the other rule will be of priority 6 which is less than 10 once the prioritize call is executed.
