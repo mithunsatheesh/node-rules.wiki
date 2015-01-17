@@ -10,9 +10,10 @@ Node-rules is a light weight forward chaining Rule Engine, written on node.js.
 
 ###Wiki
 * [Overview](https://github.com/mithunsatheesh/node-rules/wiki/Overview)
-* [Rules](https://github.com/mithunsatheesh/node-rules/wiki/Overview)
-* [Facts](https://github.com/mithunsatheesh/node-rules/wiki/Overview)
-* [Flow Control API](https://github.com/mithunsatheesh/node-rules/wiki/Overview)
-* [Dynamic control](https://github.com/mithunsatheesh/node-rules/wiki/Overview)
-* [Function List](https://github.com/mithunsatheesh/node-rules/wiki/Overview)
-* [Export/Import Rules](https://github.com/mithunsatheesh/node-rules/wiki/Overview)
+* [Rules](https://github.com/mithunsatheesh/node-rules/wiki/Rules)
+* [Facts](https://github.com/mithunsatheesh/node-rules/wiki/Facts)
+* [Flow Control API](https://github.com/mithunsatheesh/node-rules/wiki/Flow-Control-API)
+* [Dynamic control](https://github.com/mithunsatheesh/node-rules/wiki/Dynamic-Control)
+* [Function List](https://github.com/mithunsatheesh/node-rules/wiki/#)
+* [Export/Import Rules](https://github.com/mithunsatheesh/node-rules/wiki/#)
+* [Examples](https://github.com/mithunsatheesh/node-rules/wiki/Examples)
