@@ -1,6 +1,6 @@
 Facts are those input json values on which the rule engine applies its rule to obtain results. A fact can have multiple attributes as you decide.
 
-Example Fact may look like
+A sample Fact may look like
 
     {
 	  "userIP": "27.3.4.5",
