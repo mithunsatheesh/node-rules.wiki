@@ -51,7 +51,7 @@ This is field is used to store the state of a rule. This is used to activate and
 
 It is not mandatory to have this field.
 
-###### 5. <add a unique attribute>
+###### 5. add a unique attribute
 It is suggested that you should add a property which can be used as a unique identifier for a rule. Why it is because when you need to dynamically turn on/off or change priority of a rule, you will need a filter to select a rule from the engine via the APIs. That time you may use the unique property as a key for the filter for selection process.
 
 Suppose that in the above example `name` is unique for each rule. Then for changing state or re prioritizing a rule at run time, you may use a filter like `{"name":"transaction minimum"}`. 
