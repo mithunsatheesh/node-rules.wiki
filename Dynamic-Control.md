@@ -27,7 +27,7 @@ This function is used to dynamically change the priority of a rule while rule en
 The above `prioritize` call will give priority to Rule with id "one" over all the rules which are having lesser priority than 10.
 
 
-##### 3. `RuleEngine.Register(<rules>)`
+##### 3. `RuleEngine.register(<rules>)`
 We know that we can pass Rules as parameter into the Rule Engine constructor while we create the Rule Engine object like below.
 
     var RuleEngine = new RuleEngine(rules);
