@@ -3,6 +3,5 @@
 3. [Facts](https://github.com/mithunsatheesh/node-rules/wiki/Facts)
 4. [Flow Control API](https://github.com/mithunsatheesh/node-rules/wiki/Flow-Control-API)
 5. [Dynamic control](https://github.com/mithunsatheesh/node-rules/wiki/Dynamic-Control)
-6. [Function List](https://github.com/mithunsatheesh/node-rules/wiki/#)
-7. [Export/Import Rules](https://github.com/mithunsatheesh/node-rules/wiki/Exporting-and-Importing-Rules)
-8. [Examples](https://github.com/mithunsatheesh/node-rules/wiki/Examples)
+6. [Export/Import Rules](https://github.com/mithunsatheesh/node-rules/wiki/Exporting-and-Importing-Rules)
+7. [Examples](https://github.com/mithunsatheesh/node-rules/wiki/Examples)
