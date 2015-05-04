@@ -35,7 +35,7 @@ The consequence is the part where the we define what happens when the condition 
 		this.result = false;
 		R.stop();
 	}
-In the above example we use an additional parameter `result` to communicate to the code outside the rule engine that the fact was succeeded. Also the Rule API provides a number of functions here to control the flow of the rule engine. They are `R.stop()`, `R.restart()` and `R.next()`. Stop refers to stop processing the rule engine. Restart tells the rule engine to start applying all the rules again to the fact. Next is to instruct the rule engine to continue applying the rest of the rules to the fact before stoping. Check [Flow Control API](https://github.com/mithunsatheesh/node-rules/wiki/Flow-Control-API) in wiki to read more about this.
+In the above example we use an additional parameter `result` to communicate to the code outside the rule engine that the fact has succeeded. Also the Rule API provides a number of functions here to control the flow of the rule engine. They are `R.stop()`, `R.restart()` and `R.next()`. Stop refers to stop processing the rule engine. Restart tells the rule engine to start applying all the rules again to the fact. Next is to instruct the rule engine to continue applying the rest of the rules to the fact before stoping. Check [Flow Control API](https://github.com/mithunsatheesh/node-rules/wiki/Flow-Control-API) in wiki to read more about this.
 
 You can read more about flow control API here.
 
@@ -47,7 +47,7 @@ This field is used to specify the priority of a rule. The rules with higher prio
 Its not mandatory to have this field.
 
 ###### 4. on
-This is field is used to store the state of a rule. This is used to activate and diactivate rules at run time. Rules with `on` set to `false` will not be applied on the facts.
+This is field is used to store the state of a rule. This is used to activate and deactivate rules at run time. Rules with `on` set to `false` will not be applied on the facts.
 
 It is not mandatory to have this field.
 
