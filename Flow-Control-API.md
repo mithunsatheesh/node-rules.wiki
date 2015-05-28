@@ -21,7 +21,7 @@ The `R` object injected in both condition and consequence refers to the API we a
 Below are the functions available via the Flow Control API.
 
 #### R.when
-This function is used to pass the condition expression that we want to evaluate. In the above expression we pass the expression to check whether the transaction attribute of the fact in context is below 55 or not. If the expression passed to `R.when` evaluates to true, then the condition will execute. Else the rule engine will move to next rule or may terminate if there are no rules left to apply.
+This function is used to pass the condition expression that we want to evaluate. In the above expression we pass the expression to check whether the transactionTotal attribute of the fact in context is below 500 or not. If the expression passed to `R.when` evaluates to true, then the condition will execute. Else the rule engine will move to next rule or may terminate if there are no rules left to apply.
 
 #### R.next
 This function is used inside consequence functions. This is used to instruct the rule engine to start applying the next rule on the fact if any.
