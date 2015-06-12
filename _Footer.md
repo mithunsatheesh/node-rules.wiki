@@ -1,1 +1,1 @@
-[![NPM](https://nodei.co/npm/node-rules.png?downloads=true&downloadRank=true)](https://nodei.co/npm/node-rules/)  [![NPM](https://nodei.co/npm-dl/node-rules.png?months=6&height=3)](https://nodei.co/npm/node-rules/)
+[![NPM](https://nodei.co/npm-dl/node-rules.png?months=6&height=3)](https://nodei.co/npm/node-rules/)
