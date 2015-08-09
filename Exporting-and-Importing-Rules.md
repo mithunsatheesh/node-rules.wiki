@@ -22,6 +22,8 @@ Find an example below
 ###### 2. fromJSON()
 This function loads the stringified Rules back into the Rule engine. 
 
+:warning: **This uses eval() under the hood and should be considered dangerous!**
+
 Find an example below
 
     var R1 = new RuleEngine();
