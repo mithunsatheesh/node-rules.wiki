@@ -11,4 +11,4 @@ A sample Fact may look like
 	  "cardType":"Credit Card",
     }
 
-The above above fact goes through the rule engine when its executed. The conditions inside each rule will inspect the attributes again user defined conditions and consequences will be applied if they match for the fact. 
+The above fact goes through the rule engine when its executed. The conditions inside each rule will inspect the attributes again user defined conditions and consequences will be applied if they match for the fact. 
