@@ -47,7 +47,7 @@ This field is used to specify the priority of a rule. The rules with higher prio
 Its not mandatory to have this field.
 
 ###### 4. on
-This is field is used to store the state of a rule. This is used to activate and deactivate rules at run time. Rules with `on` set to `false` will not be applied on the facts.
+This field is used to store the state of a rule. This is used to activate and deactivate rules at run time. Rules with `on` set to `false` will not be applied on the facts.
 
 It is not mandatory to have this field.
 
