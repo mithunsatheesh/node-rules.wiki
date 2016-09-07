@@ -29,7 +29,7 @@ As you can see, the we have to pass an expression on to the `R.when` function wh
 Its mandatory to have this field.
 
 ###### 2. consequence
-The consequence is the part where the we define what happens when the condition evaluates to true for a particular fact. Just like in condition, fact variable will be available in `this` context. You may utilize it to add extra result attributes if needed.
+The consequence is the part where we define what happens when the condition evaluates to true for a particular fact. Just like in condition, fact variable will be available in `this` context. You may utilize it to add extra result attributes if needed.
 
     "consequence": function(R) {
 		this.result = false;
