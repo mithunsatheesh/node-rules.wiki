@@ -32,7 +32,7 @@ This function is used inside consequence functions to instruct the Rule Engine t
 As you can see above example, when the transaction is less than 500, we no longer need to process the rule. So stores false in result attribute and calls the stop immediately inside consequence.
 
 #### R.restart
-This function is used inside consequence functions to instruct the rule engine to begin applying the Rules on the fact from first. This function is also internally used by the Rule engine when the fact object is modified by a consequence function and it needs to go through all the rules once gain.
+This function is used inside consequence functions to instruct the rule engine to begin applying the Rules on the fact from first. This function is also internally used by the Rule engine when the fact object is modified by a consequence function and it needs to go through all the rules once again. Using the `ignoreFactChanges: true` option when initializing a new rule engine will turn off this functionality.
 
 
 
