@@ -1,3 +1,5 @@
+> Please note that export and import functionality will be removed off this package from Version 5.0.0 release planned 2020 April. You can carry on using this feature in versions released until 4.*.*.
+
 This section deals with the case when you need to store the rules to an external Database or you need to load the rules stored inside an external Database.
 
 #### Export & Import Functions
